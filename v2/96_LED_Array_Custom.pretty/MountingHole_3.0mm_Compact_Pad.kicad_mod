@@ -1,0 +1,42 @@
+(footprint "MountingHole_3.0mm_Compact_Pad"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Compact 3.0mm (0.3cm) mounting hole with 4.6mm annular pad")
+  (tags "mounting hole 3mm M3 compact")
+
+  (property "Reference" "REF**" (at 0 -3.2 0)
+    (layer "F.SilkS")
+    (uuid "d33c01a5-7c16-4e7e-a360-dde2fabb1e0d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "MountingHole_3.0mm_Compact_Pad" (at 0 3.2 0)
+    (layer "F.Fab")
+    (uuid "04b0162e-da4b-41e7-9173-2744eb908a52")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "6de1197a-1a3e-4dc4-ae50-c58661d60ac7")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -2.55 -2.55)
+    (end 2.55 2.55)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "c9f899d6-7e2d-433f-856b-f1eb3422c91d")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 4.6 4.6)
+    (drill 3)
+    (layers "*.Cu" "*.Mask")
+    (uuid "3d13aad7-32d2-44f6-82a4-5da77833ba59")
+  )
+
+)
