@@ -65,7 +65,7 @@
 | Area | V1 (`96_LED_Array`) | V2 (`96_LED_Array_V2`) |
 |---|---|---|
 | **Dimensions** | `60.0 × 110.0 mm` | `60.0 × 136.0 mm` (`+26.0 mm` height) |
-| **Copper Layer** | Single-sided `B.Cu`, `0` vias, `0` zones | Single-sided `B.Cu`, wide traces + lower `GND` copper pour, `0` vias |
+| **Copper Layer** | Single-sided `B.Cu`, `0` vias, `0` zones | Single-sided `B.Cu`, wide 45°-mitered traces, `0` vias, `0` zones |
 | **Ballast Resistors** | Single shared `R1` (`10 Ω, 2 W`) | `24 × 240 Ω, 0.25 W` (`R101–R308`) |
 | **Protection** | None | `F1` (`500 mA` PTC) + `Q3` (`FQP27P06` P-MOSFET) |
 | **Decoupling** | None | `C1` (`100 µF, 25 V`) + `C2` (`100 nF`) on `+12V_PROT` |

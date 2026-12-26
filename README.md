@@ -1,6 +1,41 @@
+<div align="center">
+
 # 96 White LED Array (12V, KiCad 10)
 
-Single-sided (`B.Cu`) through-hole **96 white 5 mm LED array PCB** (`12 × 8`, `3` banks × `4` series LEDs × `8` parallel strings = `24` strings) driven through an active-low NPN + MOSFET PWM stage (`BC547` + `CSZ44V`) with a `5 V` red power indicator (`D97`).
+**Single-sided (`B.Cu`) through-hole 96 white 5 mm LED array PCB (`12 × 8`, `3` banks × `4` series LEDs × `8` parallel strings) driven by an active-low NPN + MOSFET PWM stage (`BC547` + `CSZ44V`) with a `5 V` red power indicator (`D97`).**
+
+<p>
+  <a href="https://github.com/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG/stargazers"><img src="https://img.shields.io/github/stars/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG?style=flat&amp;color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG/network/members"><img src="https://img.shields.io/github/forks/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG?style=flat" alt="GitHub Forks" /></a>
+  <a href="https://github.com/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG/issues"><img src="https://img.shields.io/github/issues/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG" alt="Open Issues" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/KiCad_10-Single_Sided_B.Cu-314CB0?logo=kicad&amp;logoColor=white" alt="KiCad 10 Single-Sided B.Cu" />
+  <img src="https://img.shields.io/badge/LED_Array-96_White_5mm_(4x8x3)-EAB308" alt="96 White 5mm LEDs" />
+  <img src="https://img.shields.io/badge/Supply-12V_Array_%2F_5V_Logic-DC2626" alt="12V Array / 5V Logic" />
+  <img src="https://img.shields.io/badge/Original_V1-Tested_%26_Working-16A34A" alt="Original V1 Tested and Working" />
+  <img src="https://img.shields.io/badge/Upgraded_V2-ERC%2FDRC_Clean_(Untested)-F59E0B" alt="Upgraded V2 ERC/DRC Clean" />
+</p>
+
+<p>
+  <a href="./original"><strong>Original V1</strong></a> ·
+  <a href="./upgraded"><strong>Upgraded V2</strong></a> ·
+  <a href="#original-vs-upgraded"><strong>Comparison</strong></a> ·
+  <a href="#key-specifications-upgraded"><strong>Specifications</strong></a> ·
+  <a href="#safety--design-limits"><strong>Safety Limits</strong></a> ·
+  <a href="#project-layout"><strong>Project Layout</strong></a> ·
+  <a href="./CONNECTIONS.md"><strong>Connections</strong></a>
+</p>
+
+<img src="./upgraded/kicad_renders/v2_3d_top.png" alt="Upgraded 96 LED Array V2 top 3D PCB render" width="520" />
+
+<br />
+<sub><em>Upgraded V2 single-sided 96-LED array render (<code>60.0 × 136.0 mm</code>) — color-coded 3D models &amp; silkscreen component values, unfabricated design.</em></sub>
+
+</div>
+
+---
 
 ## Credits
 - **Original ([`original/`](./original)):** Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).
@@ -10,13 +45,11 @@ Single-sided (`B.Cu`) through-hole **96 white 5 mm LED array PCB** (`12 × 8`, `
 > - **Original ([`original/`](./original)):** Original physical hardware — **printed, tested, and working well** (`12 V` nominal, **`1.835 V`** measured across `R1 = 10 Ω` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`original/photos/`](./original/photos)).
 > - **Upgraded ([`upgraded/`](./upgraded)):** **V2 not fabricated or tested.** All V2 current and drop figures are **engineering estimates**, not bench measurements.
 
-![Upgraded 96 LED Array V2 top 3D PCB render](./upgraded/kicad_renders/v2_3d_top.png)
-
 ## Original vs. Upgraded
 
 | Feature | Original ([`original/`](./original) — Tested) | Upgraded ([`upgraded/`](./upgraded) — Not Fabricated or Tested) |
 |---|---|---|
-| **Dimensions & Copper** | `60.0 × 110.0 mm`, single-sided `B.Cu` | `60.0 × 136.0 mm`, single-sided `B.Cu` + lower `GND` pour |
+| **Dimensions & Copper** | `60.0 × 110.0 mm`, single-sided `B.Cu` | `60.0 × 136.0 mm`, single-sided `B.Cu` (45°-mitered traces, `0` vias) |
 | **Ballast Resistors** | Shared `R1 = 10 Ω, 2 W` | `24 × 240 Ω, 0.25 W` (`R101–R308`, one per string) |
 | **Input Protection** | None | `F1` (`500 mA` Bourns `MF-RHT050` PTC) + `Q3` (`FQP27P06` P-MOSFET) |
 | **Input Decoupling** | None | `C1` (`100 µF, 25 V`) + `C2` (`100 nF`) on `+12V_PROT` |
