@@ -23,7 +23,7 @@ Single-sided (`B.Cu`) through-hole **96 white 5 mm LED array PCB** (`12 × 8`, `
 | **PWM Pull-Up** | `R4 = 1 kΩ` to `+5V` (`3.66 V` loaded / `5.0 V` unloaded) | `R4 = 4.7 kΩ` + `R7 = 6.8 kΩ` (`1.70 V` loaded / `2.96 V` unloaded) |
 | **Est. Drops (`F1` + `Q3`)** | N/A | **Estimate:** `F1` `~84 mV` (`0.48 Ω`) to `~182 mV` (`1.10 Ω`); `Q3` `~10–12 mV` |
 | **LED Current** | `183.5 mA` (`7.65 mA/string` measured) | **Estimate:** `~174 mA` (`R_min`) to `~164 mA` (`R_1max` post-trip) |
-| **Silkscreen** | `GND, +5V, +12V, I/P` | `GND, +5V, +12V, PWM`, `PWM: ACTIVE LOW`, `NOT FABRICATED OR TESTED` |
+| **Silkscreen** | `GND, +5V, +12V, I/P` + component values | `GND, +5V, +12V, PWM`, `PWM: ACTIVE LOW`, component values, `NOT FABRICATED OR TESTED` |
 
 ## Key Specifications (`upgraded/`)
 - **Board Outline:** `60.0 × 136.0 mm`, single-sided `B.Cu` FR-4 (`0` `F.Cu` tracks, `0` vias), `2 × 3.0 mm` corner mounting holes.

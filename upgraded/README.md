@@ -70,7 +70,7 @@
 | **Protection** | None | `F1` (`500 mA` PTC) + `Q3` (`FQP27P06` P-MOSFET) |
 | **Decoupling** | None | `C1` (`100 µF, 25 V`) + `C2` (`100 nF`) on `+12V_PROT` |
 | **PWM Pull-Up** | `R4 = 1 kΩ` to `+5V` (`3.66 V` loaded / `5.0 V` unloaded) | `R4 = 4.7 kΩ` + `R7 = 6.8 kΩ` (`1.70 V` loaded / `2.96 V` unloaded) |
-| **Silkscreen** | `GND, +5V, +12V, I/P` | `GND, +5V, +12V, PWM`, `PWM: ACTIVE LOW`, `V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.`, `NOT FABRICATED OR TESTED` |
+| **Silkscreen** | `GND, +5V, +12V, I/P` + component values | `GND, +5V, +12V, PWM`, `PWM: ACTIVE LOW`, component values (`R101–R308 240R`, `R7 6.8k`, etc.), `V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.`, `NOT FABRICATED OR TESTED` |
 
 ---
 

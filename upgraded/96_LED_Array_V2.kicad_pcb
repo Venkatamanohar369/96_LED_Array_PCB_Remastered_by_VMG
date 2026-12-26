@@ -1715,18 +1715,18 @@
 			(uuid "8573c621-dd84-4d4d-a468-448c4c789243")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "100uF 25V"
-			(at 1.25 4.4 270)
-			(layer "F.Fab")
+			(at -5.7 0 0)
+			(layer "F.SilkS")
 			(uuid "7f80325e-4fe5-456a-ad71-5fce4cf57e04")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -4238,24 +4238,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R105"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "e3c1bbc2-2278-4f07-abb8-4b76b6e3f8d0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "59bff885-d3bd-4d1f-be64-44ed57602040")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4381,7 +4381,7 @@
 			(uuid "9fc34477-ad05-4a00-9318-153551475edc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4802,24 +4802,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R202"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "c8c5b961-7ee2-47e2-89dc-83b6efcf9f0a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "ecc76f45-6168-4916-8073-bc10d81cb958")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4945,7 +4945,7 @@
 			(uuid "ee868950-33e7-4dff-8fbb-263ec129b336")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5165,24 +5165,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R304"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "fe177f5b-f499-4c35-b1e2-8fd5a0137ed9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "b1df0eb8-5d4e-4fd7-a566-4bbf27b1a81c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -5308,7 +5308,7 @@
 			(uuid "6d9378bb-1ae7-43d1-ad09-0520c0fa464a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5327,23 +5327,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
-			(at 5.1 2.2 0)
+			(at 3.3 2.35 0)
 			(layer "F.SilkS")
 			(uuid "bcb0059a-e9cb-4aa4-aa8c-502efacb6cdb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "2.2k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 6.6 2.35 0)
+			(layer "F.SilkS")
 			(uuid "33fc0225-15d1-49fc-87f9-4255da9b1f73")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -5911,24 +5911,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R107"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "b7e0ee14-81ad-4d46-adae-fe65c10bf375")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "b3192751-3afd-4499-a038-5fd215d3bf2d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6054,7 +6054,7 @@
 			(uuid "0af0ef74-df98-48da-aad6-02dc9521f445")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6274,24 +6274,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R201"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "31233e66-5986-4c68-8cea-38542b63ab95")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "826df776-877d-4dfb-b0ba-3363c9137462")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6417,7 +6417,7 @@
 			(uuid "331334cf-bebc-4b98-97de-78bb20789ca4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6436,24 +6436,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R103"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "d2109571-d700-4433-877f-939d64dee139")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "9f18149c-be29-4d70-a62e-311dffa56e1d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6579,7 +6579,7 @@
 			(uuid "96cec00f-e3f8-420f-bc9a-95e8ce890c43")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7000,24 +7000,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R305"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "f684ee37-5d6a-4a98-aaf2-b90f52dcf335")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "e98daa7c-3b56-49be-a1d0-734fc36a8bc9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -7143,7 +7143,7 @@
 			(uuid "6908e384-ed7d-44c9-a755-00f92dfb06fb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8167,23 +8167,23 @@
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C2"
-			(at 2.5 4.3 90)
+			(at 1.7 4.3 0)
 			(layer "F.SilkS")
 			(uuid "eee115da-471b-4a78-953e-3b1039a67c9c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "100nF"
-			(at 2.5 2.5 270)
-			(layer "F.Fab")
+			(at 3.3 4.3 0)
+			(layer "F.SilkS")
 			(uuid "439121ee-f58a-4d21-86b4-e50f2b6c063d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -11662,24 +11662,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R208"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "fd9e01ee-8f13-48ca-8437-83e83bf6fdf2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "1cd2cb93-ae88-4ac0-9a59-65d7b9f70451")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -11805,7 +11805,7 @@
 			(uuid "3a197e72-8903-4242-bb2b-6ba0ea8fd553")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12877,24 +12877,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R203"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "2f12eaba-3c51-47a4-9a4c-829dd3d5e964")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "3267c87b-e835-4375-b355-f2f13a4c908d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -13020,7 +13020,7 @@
 			(uuid "2d35ccc0-52cf-4fe5-8360-90c54e586437")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13240,23 +13240,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
-			(at 5.1 2.4 0)
+			(at 3.3 2.4 0)
 			(layer "F.SilkS")
 			(uuid "b958ace1-82c2-4237-a087-1720de8479f6")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "4.7k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 6.6 2.4 0)
+			(layer "F.SilkS")
 			(uuid "3ee60afb-3d85-4d3d-8ca5-3b1dd3c42592")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -13403,7 +13403,7 @@
 			(uuid "cc953021-5b1b-4b36-b85c-8a4c4e2427b1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_1k_DIN0207_Skin.wrl"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_4k7_DIN0207_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14834,19 +14834,19 @@
 			(uuid "ca51cb86-7a71-4633-a98b-7ecf6badf841")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "500mA MF-RHT050"
-			(at 2.55 3.1 180)
-			(layer "F.Fab")
+			(at 3.9 -3.4 180)
+			(layer "F.SilkS")
 			(uuid "60e08fa6-2b35-42c6-8ed8-a5e6599f8988")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.14)
 				)
 			)
 		)
@@ -16829,24 +16829,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R308"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "03da12bf-c854-4b8e-81b4-01d7730194c5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "1e5de43b-8090-4b80-a993-a03403db0170")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -16972,7 +16972,7 @@
 			(uuid "02278d22-b96a-4218-89b0-d9b31d855a0c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17079,24 +17079,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R306"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "745a99d3-46e7-41b3-828e-b0709fa3ba9f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "727cdd72-90b9-4455-bb18-053c56f3409b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -17222,7 +17222,7 @@
 			(uuid "4fbc6ab2-1cf3-4884-bd83-6f41b56a1df7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17241,23 +17241,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
-			(at 5.1 2.4 0)
+			(at 3.5 2.4 0)
 			(layer "F.SilkS")
 			(uuid "3e1ec13a-b617-46ef-9517-e05f51de8d60")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "1k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 6.5 2.4 0)
+			(layer "F.SilkS")
 			(uuid "b8629910-6df9-41b5-87cb-56e581aaea52")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -17825,23 +17825,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
-			(at 12.5 0 0)
+			(at 12.2 0 0)
 			(layer "F.SilkS")
 			(uuid "072ae8f4-2b16-430d-abb1-5ebc37051877")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "10k"
-			(at 5.08 2.37 270)
-			(layer "F.Fab")
+			(at 13.7 0 0)
+			(layer "F.SilkS")
 			(uuid "2928511e-3266-4a9b-b5b6-51efddeafe68")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -18007,23 +18007,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
-			(at -3.47 0 0)
+			(at -3.5 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "f7e72962-e161-4bfc-bc0c-d623674712e8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "1k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at -3.5 0.9 0)
+			(layer "F.SilkS")
 			(uuid "0684d189-054c-478b-883a-35c95a120312")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -18189,24 +18189,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R301"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "e49fcd91-b250-4a3e-a094-88bfb0b9d7b7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "d51b701b-2611-4536-9daa-fa4d0094b8ae")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -18332,7 +18332,7 @@
 			(uuid "c5883c3a-1c0e-4a68-a2f3-d1825b985000")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18557,18 +18557,18 @@
 			(uuid "b0f27fe1-26da-4505-83a8-27a3abe559d3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "FQP27P06"
-			(at 2.54 2.2 180)
-			(layer "F.Fab")
+			(at 2.54 3.4 180)
+			(layer "F.SilkS")
 			(uuid "ae31c6fa-d1a2-4d9b-906d-2dc46e463221")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -18999,24 +18999,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R106"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "7121dcca-3f8c-4d31-b2c8-cb2553c62dc2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "cafa6c9e-b2b6-4b71-a15c-f456fbfbe221")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -19142,7 +19142,7 @@
 			(uuid "2dec73ad-928d-4edf-a200-bc55919e5d95")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19161,24 +19161,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R104"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "1799189c-30be-41b7-8528-40f909f4ef5c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "7ff4b22d-628b-415e-b7ce-3223b234dca6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -19304,7 +19304,7 @@
 			(uuid "22a2ec95-690b-4478-8b59-cc453cd1c0ea")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20127,24 +20127,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R207"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "7c94a888-c5be-4cd4-87f9-22c370505856")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "257d636c-32c0-404c-ab4c-d319378a7781")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -20270,7 +20270,7 @@
 			(uuid "6ee10907-e05e-4be3-a2d0-f61b512a8ac1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20892,24 +20892,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R206"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "a4596b29-0110-4929-8db3-4d7c73cee80b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "1cd5979c-7fb6-44af-a87e-1136974d8d70")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -21035,7 +21035,7 @@
 			(uuid "e5129e81-7e74-4ab6-9f02-4507d43e18bc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21255,24 +21255,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R102"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "82f8be77-ed6d-4713-9de2-093ca351bcd9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "c926d68d-4bb9-4af2-9148-1bb9cb0c3b79")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -21398,7 +21398,7 @@
 			(uuid "6119edbb-7fb6-4fb1-aad9-5d1a4ded874d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22824,24 +22824,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R302"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "9240fe3f-75c0-492a-83c2-bda07d1dfa57")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "29a7e090-c32d-4e9b-a4b9-1825db0b78c3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -22967,7 +22967,7 @@
 			(uuid "1a7dca5a-3d35-4956-aa5a-6660549f4a3b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23388,24 +23388,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R204"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "2f8f938c-74c2-4fe7-b27a-cd522b423d8f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "beee150f-33c4-4ee8-969b-2bf83494b371")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -23531,7 +23531,7 @@
 			(uuid "1a81c221-8b22-41fc-bc35-57216d57b980")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23550,23 +23550,23 @@
 		(descr "TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf")
 		(tags "TO-220-3 Vertical RM 2.54mm")
 		(property "Reference" "Q1"
-			(at 2.54 -4.1 0)
+			(at 2.54 -5.7 0)
 			(layer "F.SilkS")
 			(uuid "8710a7f9-5904-41db-80e3-811907b567d6")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "CSZ44V"
-			(at 2.54 2.2 0)
-			(layer "F.Fab")
+			(at 2.54 -4.2 0)
+			(layer "F.SilkS")
 			(uuid "fec7b362-4d88-4e03-90be-080f24ffd7aa")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -23801,18 +23801,18 @@
 			(uuid "1d083df0-4ae4-4691-842d-960968f68d28")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "Red"
-			(at 1.27 3.96 270)
-			(layer "F.Fab")
+			(at 9.3 0 0)
+			(layer "F.SilkS")
 			(uuid "9adea0ce-6141-45cf-9a52-d3c842dbd116")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -24198,24 +24198,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R307"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "b9dc9eb7-ee3e-4043-840c-333f6d16e51f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "ea56ea0c-9208-4713-8606-4049329dc361")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -24341,7 +24341,7 @@
 			(uuid "be015875-cce7-4bdd-8104-a00a792243b8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24561,24 +24561,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R303"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "a2060276-4d7a-44e2-80d1-ef542a50be5a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "989e4cb5-8f4b-4011-81e8-aa04ea718e15")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -24704,7 +24704,7 @@
 			(uuid "f2be0327-25db-4a44-8fad-708d8f3b5d70")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24723,24 +24723,23 @@
 		(descr "TO-92 leads molded, wide, drill 0.75mm (see NXP sot054_po.pdf)")
 		(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 		(property "Reference" "Q2"
-			(at 8.3 -0.9 0)
+			(at 8.0 -0.9 0)
 			(layer "F.SilkS")
 			(uuid "1282ec3b-6b48-4c01-b876-76552ed6dc29")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "BC547"
-			(at 2.5 0 0)
-			(layer "F.Fab")
-			(hide yes)
+			(at 9.5 -0.9 0)
+			(layer "F.SilkS")
 			(uuid "5892745c-5889-4f41-80f8-8018de12e89f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -25356,18 +25355,18 @@
 			(uuid "fcec36c0-23df-4638-a590-328d2fbe7ff9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "6.8k"
-			(at 5.08 2.37 270)
-			(layer "F.Fab")
+			(at 5.08 -3.85 270)
+			(layer "F.SilkS")
 			(uuid "f88b7abf-195c-4031-8030-7bd4974e2ce0")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -25514,7 +25513,7 @@
 			(uuid "db738c46-8fa6-4a3d-90f2-bd8b5ff001e9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_6k8_DIN0207_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25533,24 +25532,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R101"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "5b4eb0ee-3d5c-40fb-9dbe-3727c5e23c62")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "02e23cdd-c784-4902-b9ad-f4bf089f82ec")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25676,7 +25675,7 @@
 			(uuid "9e31016f-e87d-4977-87ab-998a9ae0a4cc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25695,24 +25694,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R108"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "7855a39c-0c39-446d-8fdd-e9c55a637a36")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "3f1d8f82-253f-441b-a2d9-e10279b95d9a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25838,7 +25837,7 @@
 			(uuid "19ed51fe-8839-41c5-910d-85f1a59e6937")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26460,24 +26459,24 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Vertical pin pitch 2.54mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R205"
-			(at 1.27 -2.37 270)
+			(at 0.45 -2.25 270)
 			(layer "F.SilkS")
 			(uuid "f94f584d-7b4f-4288-b75e-3527e98d5824")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
 		(property "Value" "240R"
-			(at 1.27 2.37 270)
-			(layer "F.Fab")
+			(at 0.45 -3.65 270)
+			(layer "F.SilkS")
 			(uuid "c20d11dd-ae88-46d6-947a-2881580799b1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -26603,7 +26602,7 @@
 			(uuid "1b78f86a-a7fc-4fc3-aafb-ea150124cdd8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/R_240R_DIN0207_Vertical_Skin.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
