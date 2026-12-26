@@ -8,11 +8,11 @@ Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad). Upgraded 
 > - **Original V1 (`./`):** Original physical hardware — **printed, tested, and working well** (`12 V` nominal supply, **`1.835 V`** measured across `R1 = 10 Ω, 2 W` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`photos/`](./photos), KiCad renders in [`kicad_renders/`](./kicad_renders)).
 > - **Upgraded V2 ([`../upgraded/`](../upgraded)):** Upgraded directly from this baseline. Passes KiCad 10 ERC and DRC (with schematic parity); **V2 not fabricated or tested.**
 
-## Original Hardware vs. Upgraded Layout
+## Original Hardware & V1 KiCad 3D Renders
 
-| Original Board — Front (`photos/Top.jpeg`) | Original Board — Copper Side (`photos/Bottom.jpeg`) | Upgraded V2 3D Top View |
-| :---: | :---: | :---: |
-| ![Original 96 LED Array PCB component side](./photos/Top.jpeg) | ![Original 96 LED Array PCB single-sided copper side](./photos/Bottom.jpeg) | ![Upgraded 96 LED Array V2 top 3D render](../upgraded/kicad_renders/v2_3d_top.png) |
+| Original Board — Front (`photos/Top.jpeg`) | Original Board — Copper Side (`photos/Bottom.jpeg`) | Original V1 — 3D Top View | Original V1 — 3D Bottom View |
+| :---: | :---: | :---: | :---: |
+| ![Original 96 LED Array PCB component side](./photos/Top.jpeg) | ![Original 96 LED Array PCB single-sided copper side](./photos/Bottom.jpeg) | ![Original 96 LED Array V1 top 3D render](./kicad_renders/96_LED_Array_F.Cu_top_3d_view.png) | ![Original 96 LED Array V1 bottom 3D render](./kicad_renders/96_LED_Array_B.Cu_bottom_3d_view.png) |
 
 Directories & Files:
 - [`photos/`](./photos) — Original physical hardware photographs (`Top.jpeg`, `Bottom.jpeg`).

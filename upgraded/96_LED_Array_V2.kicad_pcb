@@ -15001,7 +15001,7 @@
 			(uuid "41612dd1-55c6-40ae-a170-a29dce16bd9d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Bourns_MF-RHT050.step"
+		(model "${KIPRJMOD}/96_LED_Array.3dshapes/Fuse_Bourns_MF-RHT050.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

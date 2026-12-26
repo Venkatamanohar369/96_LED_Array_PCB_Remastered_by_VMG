@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.9"
     },
-    "CreationDate": "2026-12-26T10:24:18+05:30"
+    "CreationDate": "2026-12-26T12:56:45+05:30"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -57,6 +57,11 @@
       "Path": "96_LED_Array_V2-B_Mask.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
+    },
+    {
+      "Path": "96_LED_Array_V2-Edge_Cuts.gm1",
+      "FileFunction": "Profile",
+      "FilePolarity": "Positive"
     }
   ],
   "MaterialStackup": [

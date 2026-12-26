@@ -5,6 +5,12 @@
 > **Original V1 Reference (Untouched):** [`../original/`](../original) (`60.0 × 110.0 mm`) — Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).  
 > **Upgraded V2 Directory:** [`upgraded/`](./) (`60.0 × 136.0 mm`)
 
+## V2 3D PCB Renders (All Views)
+
+| V2 3D Top View (`v2_3d_top.png`) | V2 3D Bottom View (`v2_3d_bottom.png`) | V2 3D Isometric View (`v2_3d_iso.png`) |
+| :---: | :---: | :---: |
+| ![Upgraded 96 LED Array V2 top 3D render](./kicad_renders/v2_3d_top.png) | ![Upgraded 96 LED Array V2 bottom 3D render](./kicad_renders/v2_3d_bottom.png) | ![Upgraded 96 LED Array V2 isometric 3D render](./kicad_renders/v2_3d_iso.png) |
+
 ---
 
 ## 1. Overview & Circuit Architecture
@@ -38,12 +44,12 @@
    - `F1` datasheet resistance (`23 °C`): $R_{min} = 0.48\,\Omega$ (initial min), $R_{1max} = 1.10\,\Omega$ (1 hr post-trip max), $I_{hold} = 0.50\text{ A}$, $I_{trip} = 0.92\text{ A}$.
    - `Q3` datasheet $R_{DS(on)} = 0.055\,\Omega$ typ / $0.070\,\Omega$ max @ $V_{GS} = -10\text{ V}$.
    - First-order estimate at constant $V_{str} \approx 10.165\text{ V}$ (including `~1.08 mA` through `R2+R3`):
-     - **At $R_{F1} = 0.48\,\Omega$, $R_{Q3} = 0.055–0.070\,\Omega$:** `F1` drop $\approx \mathbf{84\text{ mV}}$, `Q3` drop $\approx \mathbf{10–12\text{ mV}}$, $+12\text{V\_PROT} \approx 11.90–11.91\text{ V}$, estimated total LED current $\approx \mathbf{173.9–174.2\text{ mA}}$ (**`~7.25–7.26 mA/string`**, `-5%` vs. V1).
-     - **At post-trip $R_{1max} = 1.10\,\Omega$, $R_{Q3} = 0.070\,\Omega$:** `F1` drop $\approx \mathbf{182\text{ mV}}$, `Q3` drop $\approx \mathbf{12\text{ mV}}$, $+12\text{V\_PROT} \approx 11.81\text{ V}$, estimated total LED current $\approx \mathbf{164.3\text{ mA}}$ (**`~6.85 mA/string`**, `-10.5%` vs. V1).
+     - **At $R_{F1} = 0.48\,\Omega$, $R_{Q3} = 0.055\text{–}0.070\,\Omega$:** `F1` drop $\approx \mathbf{84\text{ mV}}$, `Q3` drop $\approx \mathbf{10\text{–}12\text{ mV}}$, `+12V_PROT` $\approx 11.90\text{–}11.91\text{ V}$, estimated total LED current $\approx \mathbf{173.9\text{–}174.2\text{ mA}}$ (**`~7.25–7.26 mA/string`**, `-5%` vs. V1).
+     - **At post-trip $R_{1max} = 1.10\,\Omega$, $R_{Q3} = 0.070\,\Omega$:** `F1` drop $\approx \mathbf{182\text{ mV}}$, `Q3` drop $\approx \mathbf{12\text{ mV}}$, `+12V_PROT` $\approx 11.81\text{ V}$, estimated total LED current $\approx \mathbf{164.3\text{ mA}}$ (**`~6.85 mA/string`**, `-10.5%` vs. V1).
      - Real bench current will vary slightly with nonlinear LED $V_F(I)$ and resistor tolerances.
 3. **`PWM_IP` Open-Circuit Voltage (`R4 = 4.7 kΩ`, `R7 = 6.8 kΩ`, `R5 = 2.2 kΩ`, `V_BE = 0.7 V`):**
    - Unloaded divider: $V_{th} = 2.96\text{ V}$, $R_{th} = 2.78\text{ k}\Omega$.
-   - Loaded base current: $I_B = \frac{2.957 - 0.7}{2.779\text{k} + 2.2\text{k}} = 0.453\text{ mA} \implies V_{PWM\_IP} = 0.7 + 0.453\text{ mA} \times 2.2\text{ k}\Omega = \mathbf{1.70\text{ V}}$ (`1.76 V` at `+5.25 V`).
+   - Loaded base current: $I_B = \frac{2.957 - 0.7}{2.779\text{k} + 2.2\text{k}} = 0.453\text{ mA} \implies V_{\text{PWM-IP}} = 0.7 + 0.453\text{ mA} \times 2.2\text{ k}\Omega = \mathbf{1.70\text{ V}}$ (`1.76 V` at `+5.25 V`).
 
 ---
 

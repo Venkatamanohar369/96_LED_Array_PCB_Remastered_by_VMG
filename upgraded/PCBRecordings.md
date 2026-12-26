@@ -23,12 +23,12 @@
   - `F1` (`MF-RHT050` @ 23 °C): $R_{min} = 0.48\,\Omega$, $R_{1max} = 1.10\,\Omega$.
   - `Q3` (`FQP27P06`): $R_{DS(on)} = 0.055\,\Omega$ typ / $0.070\,\Omega$ max @ $V_{GS} = -10\text{ V}$.
   - With `Q1` (`≤ 10 mΩ`) negligible and `R2 + R3` (`~1.08 mA`) included:
-    - At $R_{F1} = 0.48\,\Omega$, $R_{Q3} = 0.055–0.070\,\Omega$: `F1` drop $\approx 84\text{ mV}$, `Q3` drop $\approx 10–12\text{ mV}$, $+12\text{V\_PROT} \approx 11.90–11.91\text{ V}$, estimated LED current $\approx \mathbf{173.9–174.2\text{ mA}}$ (**`~7.25–7.26 mA/string`**, `-5%` vs. V1).
-    - At post-trip $R_{1max} = 1.10\,\Omega$, $R_{Q3} = 0.070\,\Omega$: `F1` drop $\approx 182\text{ mV}$, `Q3` drop $\approx 12\text{ mV}$, $+12\text{V\_PROT} \approx 11.81\text{ V}$, estimated LED current $\approx \mathbf{164.3\text{ mA}}$ (**`~6.85 mA/string`**, `-10.5%` vs. V1).
+    - At $R_{F1} = 0.48\,\Omega$, $R_{Q3} = 0.055\text{–}0.070\,\Omega$: `F1` drop $\approx 84\text{ mV}$, `Q3` drop $\approx 10\text{–}12\text{ mV}$, `+12V_PROT` $\approx 11.90\text{–}11.91\text{ V}$, estimated LED current $\approx \mathbf{173.9\text{–}174.2\text{ mA}}$ (**`~7.25–7.26 mA/string`**, `-5%` vs. V1).
+    - At post-trip $R_{1max} = 1.10\,\Omega$, $R_{Q3} = 0.070\,\Omega$: `F1` drop $\approx 182\text{ mV}$, `Q3` drop $\approx 12\text{ mV}$, `+12V_PROT` $\approx 11.81\text{ V}$, estimated LED current $\approx \mathbf{164.3\text{ mA}}$ (**`~6.85 mA/string`**, `-10.5%` vs. V1).
 - **`240 Ω` Ballast Dissipation:** `12.6 mW` nominal at `7.25 mA`, `37.5 mW` worst-case normal (`12.6 V`, `2.4 V/LED`), `0.198 W < 0.25 W` even with 2 shorted LEDs in a string.
 - **Open-Circuit `PWM_IP` Voltage (With `R5` & `Q2` Base at `V_BE = 0.7 V`):**
   - Unloaded divider (`4.7 kΩ` / `6.8 kΩ`): $V_{th} = 2.96\text{ V}$ (`3.10 V` at `+5.25 V`), $R_{th} = 2.78\text{ k}\Omega$.
-  - Loaded `PWM_IP`: $I_B = \frac{2.957 - 0.7}{2.779\text{k} + 2.2\text{k}} = 0.453\text{ mA} \implies V_{PWM\_IP} = 0.7 + 0.453\text{ mA} \times 2.2\text{ k}\Omega = \mathbf{1.70\text{ V}}$ (`1.76 V` at `+5.25 V`).
+  - Loaded `PWM_IP`: $I_B = \frac{2.957 - 0.7}{2.779\text{k} + 2.2\text{k}} = 0.453\text{ mA} \implies V_{\text{PWM-IP}} = 0.7 + 0.453\text{ mA} \times 2.2\text{ k}\Omega = \mathbf{1.70\text{ V}}$ (`1.76 V` at `+5.25 V`).
   - Available collector current (`BC547` min $h_{FE} = 110$): $49.8\text{ mA} \gg 12\text{ mA}$ (`12 V / 1 kΩ`).
 
 ---
