@@ -3317,23 +3317,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
-			(at 5.1 2.2 0)
+			(at 3.3 2.25 0)
 			(layer "F.SilkS")
 			(uuid "bcb0059a-e9cb-4aa4-aa8c-502efacb6cdb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "2.2k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 6.6 2.25 0)
+			(layer "F.SilkS")
 			(uuid "33fc0225-15d1-49fc-87f9-4255da9b1f73")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -10067,23 +10067,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
-			(at 5.1 2.4 0)
+			(at 3.5 2.4 0)
 			(layer "F.SilkS")
 			(uuid "b958ace1-82c2-4237-a087-1720de8479f6")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "1k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 6.5 2.4 0)
+			(layer "F.SilkS")
 			(uuid "3ee60afb-3d85-4d3d-8ca5-3b1dd3c42592")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -11254,23 +11254,23 @@
 		(descr "Resistor, Axial_DIN0617 series, Axial, Horizontal, pin pitch=22.86mm, 2W, length*diameter=17*6mm^2")
 		(tags "Resistor Axial_DIN0617 series Axial Horizontal pin pitch 22.86mm 2W length 17mm diameter 6mm")
 		(property "Reference" "R1"
-			(at 10.2 4.5 0)
+			(at 7.7 4.1 0)
 			(layer "F.SilkS")
 			(uuid "f35d4ec9-9fc2-407d-a532-6a34934a16b8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "10R 2W"
-			(at 10.16 4.12 0)
-			(layer "F.Fab")
+			(at 12.2 4.1 0)
+			(layer "F.SilkS")
 			(uuid "9cfd66e4-6a79-41e2-bfed-51dd73659417")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -13735,23 +13735,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
-			(at 5.1 2.4 0)
+			(at 3.5 2.4 0)
 			(layer "F.SilkS")
 			(uuid "3e1ec13a-b617-46ef-9517-e05f51de8d60")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "1k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 6.5 2.4 0)
+			(layer "F.SilkS")
 			(uuid "b8629910-6df9-41b5-87cb-56e581aaea52")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -14319,23 +14319,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
-			(at 12.5 0 0)
+			(at 12.1 0 0)
 			(layer "F.SilkS")
 			(uuid "072ae8f4-2b16-430d-abb1-5ebc37051877")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "10k"
-			(at 5.08 2.37 270)
-			(layer "F.Fab")
+			(at 13.6 0 0)
+			(layer "F.SilkS")
 			(uuid "2928511e-3266-4a9b-b5b6-51efddeafe68")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -14501,23 +14501,23 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
-			(at 4.5 2.55 0)
+			(at 3.1 2.55 0)
 			(layer "F.SilkS")
 			(uuid "f7e72962-e161-4bfc-bc0c-d623674712e8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "1k"
-			(at 5.08 2.37 0)
-			(layer "F.Fab")
+			(at 3.1 4.05 0)
+			(layer "F.SilkS")
 			(uuid "0684d189-054c-478b-883a-35c95a120312")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -18502,23 +18502,23 @@
 		(descr "TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf")
 		(tags "TO-220-3 Vertical RM 2.54mm")
 		(property "Reference" "Q1"
-			(at 2.54 -4.1 0)
+			(at 2.54 -5.7 0)
 			(layer "F.SilkS")
 			(uuid "8710a7f9-5904-41db-80e3-811907b567d6")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "CSZ44V"
-			(at 2.54 2.2 0)
-			(layer "F.Fab")
+			(at 2.54 -4.2 0)
+			(layer "F.SilkS")
 			(uuid "fec7b362-4d88-4e03-90be-080f24ffd7aa")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -18753,18 +18753,18 @@
 			(uuid "1d083df0-4ae4-4691-842d-960968f68d28")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "Red"
-			(at 1.27 3.96 270)
-			(layer "F.Fab")
+			(at 6.9 0 0)
+			(layer "F.SilkS")
 			(uuid "9adea0ce-6141-45cf-9a52-d3c842dbd116")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -19351,24 +19351,23 @@
 		(descr "TO-92 leads molded, wide, drill 0.75mm (see NXP sot054_po.pdf)")
 		(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 		(property "Reference" "Q2"
-			(at 8.3 -0.9 0)
+			(at 7.8 -0.9 0)
 			(layer "F.SilkS")
 			(uuid "1282ec3b-6b48-4c01-b876-76552ed6dc29")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "BC547"
-			(at 2.5 0 0)
-			(layer "F.Fab")
-			(hide yes)
+			(at 9.3 -0.9 0)
+			(layer "F.SilkS")
 			(uuid "5892745c-5889-4f41-80f8-8018de12e89f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
