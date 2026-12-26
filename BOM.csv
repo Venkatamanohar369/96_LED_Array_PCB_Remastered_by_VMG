@@ -1,0 +1,13 @@
+Reference,Component,Value,Quantity,Footprint,Status
+D1-D96,White LED (5.8-5.9mm flange),White,96,LED_THT:LED_D5.0mm,Wired & routed on B.Cu - ERC/DRC clean
+D97,Red Indicator LED,Red (PWR_LED),1,LED_THT:LED_D5.0mm,Wired & routed on B.Cu - ERC/DRC clean
+R1,Power Resistor,10R 2W,1,96_LED_Array_Custom:R_Axial_DIN0617_L17.0mm_D6.0mm_P22.86mm_Horizontal,Wired & routed on B.Cu (P22.86mm matched to reference) - ERC/DRC clean
+R2,Resistor,1k (0.25W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Wired & routed on B.Cu - ERC/DRC clean
+R3,Resistor,10k (0.25W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Wired & routed on B.Cu - ERC/DRC clean
+R4,Resistor,1k (0.25W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Wired & routed on B.Cu - ERC/DRC clean
+R5,Resistor,2.2k (0.25W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Wired & routed on B.Cu - ERC/DRC clean
+R6,Resistor,1k (0.25W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Wired & routed on B.Cu - ERC/DRC clean
+Q1,N-Channel Power MOSFET,CSZ44V,1,Package_TO_SOT_THT:TO-220-3_Vertical,Wired (1=G 2=D 3=S) & routed on B.Cu - ERC/DRC clean
+Q2,NPN Transistor,BC547,1,Package_TO_SOT_THT:TO-92_Wide,Wired (1=C 2=B 3=E) & routed on B.Cu - ERC/DRC clean
+J1,Male Pin Header 1x04 2.54mm,"GND,+5V,+12V,I/P",1,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Wired & routed on B.Cu - ERC/DRC clean
+H1-H2,Mounting Hole 3.0mm Compact,3.0mm (0.3cm),2,96_LED_Array_Custom:MountingHole_3.0mm_Compact_Pad,Placed & isolated (no_connect) - ERC/DRC clean
