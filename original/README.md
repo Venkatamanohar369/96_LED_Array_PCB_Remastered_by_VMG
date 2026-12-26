@@ -1,0 +1,39 @@
+# 96_LED_Array (V1) — Original Hardware & Upgrade Notes
+
+Single-sided (`B.Cu`) **KiCad 10** reconstruction of the existing **`60.0 × 110.0 mm` 96 White LED Array (12V)** hardware, alongside the [`upgraded/`](../upgraded) V2 design (`60.0 × 136.0 mm`).
+
+Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad). Upgraded revision (`upgraded/`) built with AI assistance.
+
+> **Status Overview**
+> - **Original V1 (`./`):** Original physical hardware — **printed, tested, and working well** (`12 V` nominal supply, **`1.835 V`** measured across `R1 = 10 Ω, 2 W` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`photos/`](./photos), KiCad renders in [`kicad_renders/`](./kicad_renders)).
+> - **Upgraded V2 ([`../upgraded/`](../upgraded)):** Upgraded directly from this baseline. Passes KiCad 10 ERC and DRC (with schematic parity); **V2 not fabricated or tested.**
+
+## Original Hardware vs. Upgraded Layout
+
+| Original Board — Front (`photos/Top.jpeg`) | Original Board — Copper Side (`photos/Bottom.jpeg`) | Upgraded V2 3D Top View |
+| :---: | :---: | :---: |
+| ![Original 96 LED Array PCB component side](./photos/Top.jpeg) | ![Original 96 LED Array PCB single-sided copper side](./photos/Bottom.jpeg) | ![Upgraded 96 LED Array V2 top 3D render](../upgraded/kicad_renders/v2_3d_top.png) |
+
+Directories & Files:
+- [`photos/`](./photos) — Original physical hardware photographs (`Top.jpeg`, `Bottom.jpeg`).
+- [`kicad_renders/`](./kicad_renders) — V1 2D and 3D KiCad renders.
+- [`gerbers/`](./gerbers) — V1 Protel Gerbers, Excellon PTH/NPTH drill files, drill maps, and [`96_LED_Array_Gerbers.zip`](./gerbers/96_LED_Array_Gerbers.zip).
+- **KiCad 10 Project & Docs:** [`96_LED_Array.kicad_pro`](./96_LED_Array.kicad_pro), [`96_LED_Array.kicad_sch`](./96_LED_Array.kicad_sch), [`96_LED_Array.kicad_pcb`](./96_LED_Array.kicad_pcb), [`96_LED_Array_Schematic.pdf`](./96_LED_Array_Schematic.pdf), [`96_LED_Array_B_Cu_1to1_Print.pdf`](./96_LED_Array_B_Cu_1to1_Print.pdf), [`BOM.csv`](./BOM.csv), and [`../CONNECTIONS.md`](../CONNECTIONS.md).
+- **Upgraded V2:** [`../upgraded/`](../upgraded) ([`README.md`](../upgraded/README.md), [`PCBRecordings.md`](../upgraded/PCBRecordings.md)).
+
+## V1 Bill of Materials
+
+Full BOM is in [`BOM.csv`](./BOM.csv):
+
+| Ref | Qty | Value / Part | Package / Footprint | Notes |
+|---|---|---|---|---|
+| `D1–D96` | 96 | White `5 mm` LED (`5.8–5.9 mm` flange) | `LED_THT:LED_D5.0mm` | `3` banks × `8` parallel strings of `4` series LEDs |
+| `D97` | 1 | Red `5 mm` LED (`PWR_LED`) | `LED_THT:LED_D5.0mm` | `5 V` power indicator |
+| `R1` | 1 | `10 Ω, 2 W` | `96_LED_Array_Custom:R_Axial_DIN0617_L17.0mm_D6.0mm_P22.86mm_Horizontal` | Shared LED array ballast (`1.835 V` measured) |
+| `R2, R4, R6` | 3 | `1 kΩ` (`0.25 W`) | `R_Axial_DIN0207_..._P10.16mm_Horizontal` | Gate pull-up, PWM pull-up, `D97` limit |
+| `R3` | 1 | `10 kΩ` (`0.25 W`) | `R_Axial_DIN0207_..._P10.16mm_Horizontal` | `Q1` gate pull-down to `GND` |
+| `R5` | 1 | `2.2 kΩ` (`0.25 W`) | `R_Axial_DIN0207_..._P10.16mm_Horizontal` | `Q2` base resistor |
+| `Q1` | 1 | `CSZ44V` N-MOSFET | `Package_TO_SOT_THT:TO-220-3_Vertical` | Low-side array switch (`1=G, 2=D, 3=S`) |
+| `Q2` | 1 | `BC547` NPN | `Package_TO_SOT_THT:TO-92_Wide` | Inverting PWM stage (`1=C, 2=B, 3=E`) |
+| `J1` | 1 | Header `1×04` (`2.54 mm`) | `PinHeader_1x04_P2.54mm_Vertical` | `GND`, `+5V`, `+12V`, `I/P` |
+| `H1, H2` | 2 | `3.0 mm` mounting holes | `96_LED_Array_Custom:MountingHole_3.0mm_Compact_Pad` | Isolated mechanical holes |

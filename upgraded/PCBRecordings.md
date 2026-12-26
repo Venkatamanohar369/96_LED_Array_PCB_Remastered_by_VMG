@@ -2,8 +2,8 @@
 
 > **Status:** **NOT FABRICATED OR TESTED** (cannot yet be physically tested or fit-checked)  
 > **Credits:** V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.  
-> **Original V1 Reference (Untouched):** [`../`](../) (`60.0 × 110.0 mm`)  
-> **V2 Directory:** [`v2/`](./) (`60.0 × 136.0 mm`)
+> **Original V1 Reference (Untouched):** [`../original/`](../original) (`60.0 × 110.0 mm`)  
+> **Upgraded V2 Directory:** [`upgraded/`](./) (`60.0 × 136.0 mm`)
 
 ---
 

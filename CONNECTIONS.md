@@ -1,9 +1,9 @@
 # Component Connections & Assembly Notes (`96_LED_Array`)
 
-Pin-to-pin net reference and practical assembly notes for the **KiCad 10** single-sided `60 x 110 mm` **96 White LED Array** board ([`96_LED_Array.kicad_sch`](./96_LED_Array.kicad_sch) / [`96_LED_Array.kicad_pcb`](./96_LED_Array.kicad_pcb)).
+Pin-to-pin net reference and practical assembly notes for the **KiCad 10** V1 single-sided `60 x 110 mm` **96 White LED Array** board ([`original/96_LED_Array.kicad_sch`](./original/96_LED_Array.kicad_sch) / [`original/96_LED_Array.kicad_pcb`](./original/96_LED_Array.kicad_pcb)).
 
 > **Board Overview:** `60.0 x 110.0 mm`, single-sided (`B.Cu` copper routing only; `0` `F.Cu` tracks, `0` vias, `0` copper zones).  
-> **Status:** Passes KiCad 10 ERC and DRC with schematic parity (`0` errors, `0` warnings). Reconstructs the already-printed, tested, and working original hardware; ready for physical printing (`gerbers/`, `96_LED_Array_Schematic.pdf`, and `96_LED_Array_B_Cu_1to1_Print.pdf`).
+> **Status:** Passes KiCad 10 ERC and DRC with schematic parity (`0` errors, `0` warnings). Reconstructs the already-printed, tested, and working original hardware; ready for physical printing (`original/gerbers/`, `original/96_LED_Array_Schematic.pdf`, and `original/96_LED_Array_B_Cu_1to1_Print.pdf`).
 
 ---
 
@@ -80,6 +80,6 @@ The board drives **96 white 5 mm LEDs** organized into **24 parallel columns of 
 ## 3. Practical Assembly & DIY Printing Notes
 
 - **Single-sided soldering:** All components insert from the top (`F.Silkscreen`) side flush to the board and are soldered on the bottom (`B.Cu`) copper layer. Pay attention to LED cathode flat/square-pad polarity (`Pin 1 = K` bottom for `D1–D96`, `Pin 1 = K` top for `D97`).
-- **Home / toner-transfer printing:** Use [`96_LED_Array_B_Cu_1to1_Print.pdf`](./96_LED_Array_B_Cu_1to1_Print.pdf) printed at **Actual Size (100% scale, no fit-to-page)**. It outputs `B.Cu + Edge.Cuts` in high-contrast black & white with actual-size drill guide dots.
-- **Commercial PCB fab:** Upload [`gerbers/96_LED_Array_Gerbers.zip`](./gerbers/96_LED_Array_Gerbers.zip) directly (1.6 mm FR-4, Green soldermask, White silkscreen, 1 oz copper, HASL/ENIG).
+- **Home / toner-transfer printing:** Use [`original/96_LED_Array_B_Cu_1to1_Print.pdf`](./original/96_LED_Array_B_Cu_1to1_Print.pdf) printed at **Actual Size (100% scale, no fit-to-page)**. It outputs `B.Cu + Edge.Cuts` in high-contrast black & white with actual-size drill guide dots.
+- **Commercial PCB fab:** Upload [`original/gerbers/96_LED_Array_Gerbers.zip`](./original/gerbers/96_LED_Array_Gerbers.zip) directly (1.6 mm FR-4, Green soldermask, White silkscreen, 1 oz copper, HASL/ENIG).
 - **PWM logic note:** Because `Q2` inverts `I/P`, `0%` PWM duty (or `I/P` disconnected) leaves the LEDs **100% ON**, while `100%` PWM duty (`+5 V`) turns the LEDs **OFF**.

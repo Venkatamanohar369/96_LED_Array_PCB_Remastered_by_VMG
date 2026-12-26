@@ -2,8 +2,8 @@
 
 > **Project Status:** **NOT FABRICATED OR TESTED** (cannot yet be physically tested or fit-checked)  
 > **Credits:** V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.  
-> **Original V1 Reference (Untouched):** [`../`](../) (`60.0 × 110.0 mm`) — Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).  
-> **V2 Directory:** [`v2/`](./) (`60.0 × 136.0 mm`)
+> **Original V1 Reference (Untouched):** [`../original/`](../original) (`60.0 × 110.0 mm`) — Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).  
+> **Upgraded V2 Directory:** [`upgraded/`](./) (`60.0 × 136.0 mm`)
 
 ---
 
@@ -71,6 +71,6 @@
 ## 5. V2 Project Files
 - KiCad Project: [`96_LED_Array_V2.kicad_pro`](96_LED_Array_V2.kicad_pro), [`96_LED_Array_V2.kicad_sch`](96_LED_Array_V2.kicad_sch), [`96_LED_Array_V2.kicad_pcb`](96_LED_Array_V2.kicad_pcb)
 - Schematic & 1:1 Print PDFs: [`96_LED_Array_V2_Schematic.pdf`](96_LED_Array_V2_Schematic.pdf), [`96_LED_Array_V2_B_Cu_1to1_Print.pdf`](96_LED_Array_V2_B_Cu_1to1_Print.pdf)
-- Fabrication Files: [`gerbers/`](gerbers/), [`96_LED_Array_V2_Gerbers.zip`](96_LED_Array_V2_Gerbers.zip), [`BOM.csv`](BOM.csv)
-- Visuals: [`kicad_renders/`](kicad_renders/) (`v2_3d_top.png`, `v2_3d_bottom.png`, `v2_3d_iso.png`, `96_LED_Array_V2_3D.wrl`)
+- Fabrication Files: [`gerbers/`](gerbers/) ([`gerbers/96_LED_Array_V2_Gerbers.zip`](gerbers/96_LED_Array_V2_Gerbers.zip)), [`BOM.csv`](BOM.csv)
+- Visuals: [`kicad_renders/`](kicad_renders/) (`v2_3d_top.png`, `v2_3d_bottom.png`, `v2_3d_iso.png`)
 - Engineering Docs: [`PCBRecordings.md`](PCBRecordings.md)
