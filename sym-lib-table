@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "96_LED_Array_Custom")(type "KiCad")(uri "${KIPRJMOD}/96_LED_Array_Custom.kicad_sym")(options "")(descr "Project-local custom symbols for 96_LED_Array"))
+)
