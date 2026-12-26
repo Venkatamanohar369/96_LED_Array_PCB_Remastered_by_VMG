@@ -79,4 +79,11 @@
 - Schematic & 1:1 Print PDFs: [`96_LED_Array_V2_Schematic.pdf`](96_LED_Array_V2_Schematic.pdf), [`96_LED_Array_V2_B_Cu_1to1_Print.pdf`](96_LED_Array_V2_B_Cu_1to1_Print.pdf)
 - Fabrication Files: [`gerbers/`](gerbers/) ([`gerbers/96_LED_Array_V2_Gerbers.zip`](gerbers/96_LED_Array_V2_Gerbers.zip)), [`BOM.csv`](BOM.csv)
 - Visuals: [`kicad_renders/`](kicad_renders/) (`v2_3d_top.png`, `v2_3d_bottom.png`, `v2_3d_iso.png`)
-- Engineering Docs: [`PCBRecordings.md`](PCBRecordings.md)
+- **Engineering Docs:** [`PCBRecordings.md`](PCBRecordings.md)
+
+---
+
+## 6. Known Issues (Not Yet Fixed)
+- **`H2` mounting hole vs. `/GND` trace clearance:** The `/GND` trace passes `2.88 mm` (`2.876 mm`) from the `H2` (`3.0 mm` drill) hole center (`0.58 mm` outside the `4.6 mm` pad), so a metal M3 screw head (`Ø5.5–6.0 mm`) or flat washer (`Ø7.0 mm`, `r = 3.50 mm`) may touch/short `/GND` (use a nylon washer or narrow-head screw until rerouted).
+- **`Q1` / `Q3` TO-220 drill tolerance:** `Q1` (`CSZ44V`) and `Q3` (`FQP27P06`) use `1.10 mm` drills; nominal TO-220 leads (`0.775 × 0.48 mm`, `0.912 mm` diagonal) fit, but datasheet maximum-size leads (`1.00 × 0.60 mm`, `1.166 mm` diagonal) may bind.
+- **No explicit Pin 1 labels for `Q1` / `Q3`:** `F.Silkscreen` lacks explicit `1` / `G` Pin 1 text for `Q1` and `Q3` (relies on the rear tab double-line outline and `B.Cu` square Pin 1 pad).
