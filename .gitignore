@@ -1,0 +1,28 @@
+# Local backups, history, and temporary logs
+Backups/
+History/
+*-backups/
+~*
+*.tmp
+*.log
+*.LOG
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*_drc_violations.json
+
+# KiCad local state, lock files, and MCP auto-backups
+*.kicad_prl
+*.lck
+fp-info-cache
+.mcp-backups/
+.history/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private interview prep notes
+Interviewprep.md
