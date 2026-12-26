@@ -2,6 +2,8 @@
 
 Single-sided (`B.Cu`) through-hole **96 White LED Array (12V)** PCB designed in KiCad 10. It drives **96 white 5 mm LEDs** (`12 × 8`, arranged as `3` banks × `4` series LEDs × `8` parallel strings = `24` strings) through an active-low NPN + MOSFET PWM stage (`BC547` + `CSZ44V`) with a `5 V` red power indicator (`D97`).
 
+See also: [R260 Motor Breakout PCB (`Venkatamanohar369/R260-motor-pcb-stem`)](https://github.com/Venkatamanohar369/R260-motor-pcb-stem)
+
 ## Credits
 - **V1 (Root):** Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).
 - **V2 ([`v2/`](v2/)):** V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.
