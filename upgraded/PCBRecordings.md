@@ -1,7 +1,7 @@
 # PCB Engineering Decision Log — 96_LED_Array V2 (`PCBRecordings`)
 
 > **Status:** **NOT FABRICATED OR TESTED** (cannot yet be physically tested or fit-checked)  
-> **Credits:** V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.  
+> **Credits:** V2 redesigned by Venkata Manohar G (upgraded from the May 2025 V1 T-Works prototype). Built with AI assistance.  
 > **Original V1 Reference (Untouched):** [`../original/`](../original) (`60.0 × 110.0 mm`)  
 > **Upgraded V2 Directory:** [`upgraded/`](./) (`60.0 × 136.0 mm`)
 
@@ -13,7 +13,7 @@
 3. **Resettable Overcurrent Protection (`F1`: Bourns `MF-RHT050`)**: `500 mA` hold / `0.92 A` trip PPTC polyfuse upstream of `Q3` on `+12V_IN` $\rightarrow$ `+12V_FUSED`.
 4. **Input Decoupling (`C1`: `100 µF, 25 V` + `C2`: `100 nF`)**: Placed downstream of `Q3` on `+12V_PROT` for PWM switching edge decoupling and low-frequency bulk hold-up.
 5. **`3.3 V` Controller-Safe Pull-Up (`R4 = 4.7 kΩ` + `R7 = 6.8 kΩ`)**: Prevents V1's `+5V` pull-up (`3.66 V` loaded / `5.0 V` unloaded) from back-feeding `3.3 V` GPIO ESD diodes.
-6. **Silkscreen & Credits**: Labels `J1` (`GND, +5V, +12V, PWM`), adds `PWM: ACTIVE LOW`, credits `V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.`, and marks `NOT FABRICATED OR TESTED`.
+6. **Silkscreen & Credits**: Labels `J1` (`GND, +5V, +12V, PWM`), adds `PWM: ACTIVE LOW`, prints a clean professional watermark (`96 White LED Array-12V | Rev 2.0`, `Designed by Venkata Manohar G`), and marks `NOT FABRICATED OR TESTED`.
 
 ---
 

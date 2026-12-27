@@ -27659,36 +27659,36 @@
 		(layer "Edge.Cuts")
 		(uuid "6691310f-c9dc-435f-a405-05706e37c899")
 	)
-	(gr_text "96 White LED Array-12V | Rev 2.0 - Venkata Manohar G"
+	(gr_text "96 White LED Array-12V | Rev 2.0"
 		(at 30 131.6 0)
 		(layer "F.SilkS")
 		(uuid "2326dcad-92a7-4393-88e9-292006e99350")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 0.85 0.85)
 				(thickness 0.14)
 			)
 		)
 	)
-	(gr_text "Built with AI assistance."
-		(at 30 133 0)
+	(gr_text "Designed by Venkata Manohar G"
+		(at 30 133.1 0)
 		(layer "F.SilkS")
 		(uuid "8d74a1c3-4e21-4b90-9c12-7a8e6f5d4b11")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 0.80 0.80)
 				(thickness 0.14)
 			)
 		)
 	)
 	(gr_text "NOT FABRICATED OR TESTED"
-		(at 30 134.5 0)
+		(at 30 134.6 0)
 		(layer "F.SilkS")
 		(uuid "56e492d6-961b-4ba6-8004-1ba3c21b9bef")
 		(effects
 			(font
-				(size 0.85 0.85)
-				(thickness 0.15)
+				(size 0.80 0.80)
+				(thickness 0.14)
 			)
 		)
 	)

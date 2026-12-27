@@ -1,7 +1,7 @@
 # 96_LED_Array V2 — Upgraded Single-Sided 96-LED Array PCB
 
 > **Project Status:** **NOT FABRICATED OR TESTED** (cannot yet be physically tested or fit-checked)  
-> **Credits:** V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.  
+> **Credits:** V2 redesigned by Venkata Manohar G (upgraded from the May 2025 V1 T-Works prototype). Built with AI assistance.  
 > **Original V1 Reference (Untouched):** [`../original/`](../original) (`60.0 × 110.0 mm`) — Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).  
 > **Upgraded V2 Directory:** [`upgraded/`](./) (`60.0 × 136.0 mm`)
 
@@ -70,7 +70,7 @@
 | **Protection** | None | `F1` (`500 mA` PTC) + `Q3` (`FQP27P06` P-MOSFET) |
 | **Decoupling** | None | `C1` (`100 µF, 25 V`) + `C2` (`100 nF`) on `+12V_PROT` |
 | **PWM Pull-Up** | `R4 = 1 kΩ` to `+5V` (`3.66 V` loaded / `5.0 V` unloaded) | `R4 = 4.7 kΩ` + `R7 = 6.8 kΩ` (`1.70 V` loaded / `2.96 V` unloaded) |
-| **Silkscreen** | `GND, +5V, +12V, I/P` + component values | `GND, +5V, +12V, PWM`, `PWM: ACTIVE LOW`, component values (`R101–R308 240R`, `R7 6.8k`, etc.), `V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.`, `NOT FABRICATED OR TESTED` |
+| **Silkscreen** | `GND, +5V, +12V, I/P`, component values, `96 White LED Array-12V - Designed by Venkata Manohar G` | `GND, +5V, +12V, PWM`, `PWM: ACTIVE LOW`, component values (`R101–R308 240R`, `R7 6.8k`, etc.), `96 White LED Array-12V \| Rev 2.0`, `Designed by Venkata Manohar G`, `NOT FABRICATED OR TESTED` |
 
 ---
 

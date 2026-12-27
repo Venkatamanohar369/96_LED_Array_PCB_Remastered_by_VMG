@@ -8,8 +8,8 @@
 		(title "96_LED_Array (V1)")
 		(date "2026-12-25")
 		(rev "1.0")
-		(company "Designed by Venkata Manohar G.")
-		(comment 1 "Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).")
+		(company "Venkata Manohar G")
+		(comment 1 "Designed & built by Venkata Manohar G (May 2025, T-Works Hyderabad).")
 	)
 	(lib_symbols
 		(symbol "Device:LED"

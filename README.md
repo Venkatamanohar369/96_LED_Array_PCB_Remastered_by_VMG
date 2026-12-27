@@ -37,13 +37,22 @@
 
 ---
 
-## Credits
-- **Original ([`original/`](./original)):** Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).
-- **Upgraded ([`upgraded/`](./upgraded)):** V2 by Venkata Manohar G (from May 2025 V1). Built with AI assistance.
+## Credits & Build Story
+- **Original V1 ([`original/`](./original)):** Designed and built by **Venkata Manohar G** — fabricated in **May 2025** at **T-Works** (Raidurgam, Hyderabad, across from T-Hub) with the help of a mutual friend for around **₹470** (~₹470–₹500).
+- **Upgraded V2 ([`upgraded/`](./upgraded)):** Redesigned in KiCad by **Venkata Manohar G** with AI assistance.
 
 > **Status:**
-> - **Original ([`original/`](./original)):** Original physical hardware — **printed, tested, and working well** (`12 V` nominal, **`1.835 V`** measured across `R1 = 10 Ω` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`original/photos/`](./original/photos)).
+> - **Original ([`original/`](./original)):** Original physical hardware — **fabricated, hand-soldered, tested, and working well** (`12 V` nominal, **`1.835 V`** measured across `R1 = 10 Ω` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`original/photos/`](./original/photos)).
 > - **Upgraded ([`upgraded/`](./upgraded)):** **V2 not fabricated or tested.** All V2 current and drop figures are **engineering estimates**, not bench measurements.
+
+### How V1 Was Built (May 2025, T-Works Hyderabad)
+- **Why I Built It:** I built a custom 96-LED 12 V array PCB to drive 96 white 5 mm LEDs efficiently with PWM brightness control. Instead of wiring 96 LEDs on a messy breadboard or perfboard, I designed a single-sided layout in KiCad arranged into 24 parallel strings of 4 series LEDs, keeping all traces on the bottom copper layer (`B.Cu`) with zero vias for fast, clean, and cost-effective through-hole fabrication.
+- **When & Where:** Fabricated in **May 2025** at **T-Works** in Raidurgam, Hyderabad (right across from T-Hub), with the help of a mutual friend. I exported Gerber and drill files from KiCad, submitted them to their PCB prototyping lab, and got the single-sided bare board made for around **₹470** (~₹470–₹500).
+- **Fabrication & Assembly (Subtractive Chemical Etching on FR-4):**
+  1. **CNC Drilling:** Drilled all through-holes for the 96 LEDs, resistors, and driver transistors.
+  2. **UV Imaging & Etching:** Transferred the bottom-layer (`B.Cu`) copper pattern via UV imaging and chemically etched away unwanted copper, leaving smooth tracks and pads.
+  3. **Solder Mask & Silkscreen:** Cured insulating green solder mask over `B.Cu` (exposing only copper pads) along with white silkscreen labels.
+  4. **Hand Assembly:** Populated all through-hole components from the top and hand-soldered every lead on the bottom pads.
 
 ## Original vs. Upgraded
 

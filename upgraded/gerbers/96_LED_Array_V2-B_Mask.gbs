@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.9*%
-%TF.CreationDate,2026-12-26T13:22:07+05:30*%
+%TF.CreationDate,2026-12-27T10:14:58+05:30*%
 %TF.ProjectId,96_LED_Array_V2,39365f4c-4544-45f4-9172-7261795f5632,2.0*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Bot*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-26 13:22:07*
+G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-27 10:14:58*
 %MOMM*%
 %LPD*%
 G01*
@@ -41,9 +41,6 @@ G04 Aperture macros list end*
 %ADD19O,1.905000X2.000000*%
 %ADD20R,1.500000X1.500000*%
 %ADD21C,1.500000*%
-%TA.AperFunction,Profile*%
-%ADD22C,0.100000*%
-%TD*%
 G04 APERTURE END LIST*
 D10*
 %TO.C,D86*%
@@ -822,13 +819,4 @@ X26800000Y-50470000D03*
 D11*
 X26800000Y-47930000D03*
 %TD*%
-D22*
-X0Y0D02*
-X60000000Y0D01*
-X0Y-136000000D02*
-X0Y0D01*
-X60000000Y0D02*
-X60000000Y-136000000D01*
-X60000000Y-136000000D02*
-X0Y-136000000D01*
 M02*

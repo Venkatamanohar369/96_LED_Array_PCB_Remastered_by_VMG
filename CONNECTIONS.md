@@ -3,7 +3,7 @@
 Pin-to-pin net reference and practical assembly notes for the **KiCad 10** V1 single-sided `60 x 110 mm` **96 White LED Array** board ([`original/96_LED_Array.kicad_sch`](./original/96_LED_Array.kicad_sch) / [`original/96_LED_Array.kicad_pcb`](./original/96_LED_Array.kicad_pcb)).
 
 > **Board Overview:** `60.0 x 110.0 mm`, single-sided (`B.Cu` copper routing only; `0` `F.Cu` tracks, `0` vias, `0` copper zones).  
-> **Status:** Passes KiCad 10 ERC and DRC with schematic parity (`0` errors, `0` warnings). Reconstructs the already-printed, tested, and working original hardware; ready for physical printing (`original/gerbers/`, `original/96_LED_Array_Schematic.pdf`, and `original/96_LED_Array_B_Cu_1to1_Print.pdf`).
+> **Status:** Passes KiCad 10 ERC and DRC with schematic parity (`0` errors, `0` warnings). Documents the May 2025 T-Works fabricated, tested, and working original hardware; ready for physical printing (`original/gerbers/`, `original/96_LED_Array_Schematic.pdf`, and `original/96_LED_Array_B_Cu_1to1_Print.pdf`).
 
 ---
 

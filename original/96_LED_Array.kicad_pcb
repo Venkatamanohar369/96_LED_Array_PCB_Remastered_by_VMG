@@ -11,8 +11,8 @@
 		(title "96_LED_Array (V1)")
 		(date "2026-12-25")
 		(rev "1.0")
-		(company "Designed by Venkata Manohar G.")
-		(comment 1 "Designed and built by Venkata Manohar G (May 2025, T-Works Hyderabad).")
+		(company "Venkata Manohar G")
+		(comment 1 "Designed & built by Venkata Manohar G (May 2025, T-Works Hyderabad).")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -21707,24 +21707,13 @@
 			)
 		)
 	)
-	(gr_text "Designed by Venkata Manohar G."
-		(at 30 106.8 0)
+	(gr_text "96 White LED Array-12V - Designed by Venkata Manohar G"
+		(at 30 107.6 0)
 		(layer "F.SilkS")
 		(uuid "45a985f2-f41c-4d50-9408-1fb6389b7a55")
 		(effects
 			(font
-				(size 0.85 0.85)
-				(thickness 0.14)
-			)
-		)
-	)
-	(gr_text "Redrawn in KiCad by Venkata Manohar G."
-		(at 30 108.3 0)
-		(layer "F.SilkS")
-		(uuid "b6c8e4d1-9f32-4a12-8b76-5e2d901c4a88")
-		(effects
-			(font
-				(size 0.85 0.85)
+				(size 0.80 0.80)
 				(thickness 0.14)
 			)
 		)
