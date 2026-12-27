@@ -48,11 +48,12 @@
 ### How V1 Was Built (May 2025, T-Works Hyderabad)
 - **Why I Built It:** I built a custom 96-LED 12 V array PCB to drive 96 white 5 mm LEDs efficiently with PWM brightness control. Instead of wiring 96 LEDs on a messy breadboard or perfboard, I designed a single-sided layout in KiCad arranged into 24 parallel strings of 4 series LEDs, keeping all traces on the bottom copper layer (`B.Cu`) with zero vias for fast, clean, and cost-effective through-hole fabrication.
 - **When & Where:** Fabricated in **May 2025** at **T-Works** in Raidurgam, Hyderabad (right across from T-Hub), with the help of a mutual friend. I exported Gerber and drill files from KiCad, submitted them to their PCB prototyping lab, and got the single-sided bare board made for around **₹470** (~₹470–₹500).
-- **Fabrication & Assembly (Subtractive Chemical Etching on FR-4):**
-  1. **CNC Drilling:** Drilled all through-holes for the 96 LEDs, resistors, and driver transistors.
-  2. **UV Imaging & Etching:** Transferred the bottom-layer (`B.Cu`) copper pattern via UV imaging and chemically etched away unwanted copper, leaving smooth tracks and pads.
-  3. **Solder Mask & Silkscreen:** Cured insulating green solder mask over `B.Cu` (exposing only copper pads) along with white silkscreen labels.
-  4. **Hand Assembly:** Populated all through-hole components from the top and hand-soldered every lead on the bottom pads.
+- **File Recovery Note:** The original May 2025 KiCad files and Gerbers were lost to Windows corruption. The files here were rebuilt later from the physical board with AI assistance.
+- **Fabrication & Assembly (T-Works Bare Board + Home Electronics Lab Soldering):**
+  1. **CNC Drilling:** Through-holes for the 96 LEDs, resistors, header, and driver transistors were CNC-drilled at T-Works' PCB prototyping lab.
+  2. **Imaging & Chemical Etching:** The single-sided bottom-layer (`B.Cu`) copper pattern was imaged and chemically etched on copper-clad FR-4 to leave smooth tracks and circular pads.
+  3. **Solder Mask & Silkscreen:** Insulating green solder mask was applied over `B.Cu` (leaving copper pads exposed) along with white top-side silkscreen labels.
+  4. **BOM Sourcing & Home Lab Assembly:** Components were sourced from a distributor using the BOM, then populated from the top and hand-soldered on the bottom pads in my home electronics lab.
 
 ## Original vs. Upgraded
 

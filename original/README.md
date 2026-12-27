@@ -11,12 +11,12 @@ Designed and built by **Venkata Manohar G** (fabricated in **May 2025** at **T-W
 ## Design Purpose & Fabrication Process (T-Works, May 2025)
 
 1. **Purpose & Design Choices:** Built as a custom 96-LED 12 V array PCB to drive 96 white 5 mm LEDs efficiently with PWM brightness control. Instead of wiring 96 LEDs on a breadboard or perfboard, the single-sided KiCad layout arranges them into 24 parallel strings of 4 series LEDs with all traces on `B.Cu` and zero vias for fast, clean, cost-effective through-hole fabrication.
-2. **When & Where:** Bare board fabricated in **May 2025** at **T-Works in Raidurgam, Hyderabad** (right across from T-Hub) with the help of a mutual friend. Gerber and drill files exported from KiCad were submitted to their PCB prototyping lab (~**₹470**, approx. ₹470–₹500).
-3. **Fabrication & Assembly (Subtractive Chemical Etching on FR-4):**
-   - CNC-drilled all through-holes for the 96 LEDs, resistors, and driver transistors.
-   - Transferred the `B.Cu` copper pattern using UV imaging and chemically etched away unwanted copper.
-   - Cured green solder mask over the bottom layer (exposing only copper pads) with white silkscreen labels.
-   - Populated through-hole components from the top and hand-soldered all leads on the bottom pads.
+2. **When & Where:** Bare board fabricated in **May 2025** at **T-Works in Raidurgam, Hyderabad** (right across from T-Hub) with the help of a mutual friend. Gerber and drill files exported from KiCad were submitted to their PCB prototyping lab (~**₹470**, approx. ₹470–₹500). The original May 2025 KiCad files and Gerbers were lost to Windows corruption. The files here were rebuilt later from the physical board with AI assistance.
+3. **Fabrication & Assembly (T-Works Bare Board + Home Electronics Lab Soldering):**
+   - CNC-drilled all through-holes for the 96 LEDs, resistors, header, and driver transistors at T-Works' PCB prototyping lab.
+   - Imaged and chemically etched the `B.Cu` copper pattern on copper-clad FR-4 to remove unwanted copper.
+   - Applied green solder mask over the bottom layer (exposing only copper pads) with white top-side silkscreen labels.
+   - Sourced components from a distributor using the BOM, then populated them from the top and hand-soldered all leads on the bottom pads in my home electronics lab.
 
 ## Original Hardware & V1 KiCad 3D Renders
 
