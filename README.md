@@ -39,7 +39,7 @@
 
 ## Credits & Build Story
 - **Original V1 ([`original/`](./original)):** Designed and built by **Venkata Manohar G** — fabricated in **May 2025** at **T-Works** (Raidurgam, Hyderabad, across from T-Hub) with the help of a mutual friend for around **₹470** (~₹470–₹500).
-- **Upgraded V2 ([`upgraded/`](./upgraded)):** Redesigned in KiCad by **Venkata Manohar G** with AI assistance.
+- **Upgraded V2 ([`upgraded/`](./upgraded)):** Designed in KiCad by **Venkata Manohar G** (90% work by Venkata Manohar G; 10% AI used for PCB calculations, improvements, and suggestions).
 
 > **Status:**
 > - **Original ([`original/`](./original)):** Original physical hardware — **fabricated, hand-soldered, tested, and working well** (`12 V` nominal, **`1.835 V`** measured across `R1 = 10 Ω` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`original/photos/`](./original/photos)).
@@ -48,7 +48,7 @@
 ### How V1 Was Built (May 2025, T-Works Hyderabad)
 - **Why I Built It:** I built a custom 96-LED 12 V array PCB to drive 96 white 5 mm LEDs efficiently with PWM brightness control. Instead of wiring 96 LEDs on a messy breadboard or perfboard, I designed a single-sided layout in KiCad arranged into 24 parallel strings of 4 series LEDs, keeping all traces on the bottom copper layer (`B.Cu`) with zero vias for fast, clean, and cost-effective through-hole fabrication.
 - **When & Where:** Fabricated in **May 2025** at **T-Works** in Raidurgam, Hyderabad (right across from T-Hub), with the help of a mutual friend. I exported Gerber and drill files from KiCad, submitted them to their PCB prototyping lab, and got the single-sided bare board made for around **₹470** (~₹470–₹500).
-- **File Recovery Note:** The original May 2025 KiCad files and Gerbers were lost to Windows corruption. The files here were rebuilt later from the physical board with AI assistance.
+- **File Recovery Note:** The original May 2025 KiCad files and Gerbers were lost to Windows corruption. The files here were rebuilt later from the physical board by **Venkata Manohar G**.
 - **Fabrication & Assembly (T-Works Bare Board + Home Electronics Lab Soldering):**
   1. **CNC Drilling:** Through-holes for the 96 LEDs, resistors, header, and driver transistors were CNC-drilled at T-Works' PCB prototyping lab.
   2. **Imaging & Chemical Etching:** The single-sided bottom-layer (`B.Cu`) copper pattern was imaged and chemically etched on copper-clad FR-4 to leave smooth tracks and circular pads.

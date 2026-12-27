@@ -2,7 +2,7 @@
 
 Single-sided (`B.Cu`) **KiCad 10** documentation and layout for the **`60.0 × 110.0 mm` 96 White LED Array (12V)** hardware, alongside the [`upgraded/`](../upgraded) V2 design (`60.0 × 136.0 mm`).
 
-Designed and built by **Venkata Manohar G** (fabricated in **May 2025** at **T-Works, Raidurgam, Hyderabad**, across from T-Hub, with the help of a mutual friend for around **₹470** / ~₹470–₹500). Upgraded revision ([`upgraded/`](../upgraded)) built with AI assistance.
+Designed and built by **Venkata Manohar G** (fabricated in **May 2025** at **T-Works, Raidurgam, Hyderabad**, across from T-Hub, with the help of a mutual friend for around **₹470** / ~₹470–₹500). Upgraded V2 PCB ([`upgraded/`](../upgraded)) designed by **Venkata Manohar G** (90% work by Venkata Manohar G; 10% AI used for PCB calculations, improvements, and suggestions).
 
 > **Status Overview**
 > - **Original V1 (`./`):** Physical hardware — **fabricated at T-Works (May 2025), hand-soldered, tested, and working well** (`12 V` nominal supply, **`1.835 V`** measured across `R1 = 10 Ω, 2 W` $\implies$ **`~184 mA`** (`183.5 mA`) total, `~7.65 mA/string`, `~2.54 V/LED`; photos in [`photos/`](./photos), KiCad renders in [`kicad_renders/`](./kicad_renders)).
@@ -11,7 +11,7 @@ Designed and built by **Venkata Manohar G** (fabricated in **May 2025** at **T-W
 ## Design Purpose & Fabrication Process (T-Works, May 2025)
 
 1. **Purpose & Design Choices:** Built as a custom 96-LED 12 V array PCB to drive 96 white 5 mm LEDs efficiently with PWM brightness control. Instead of wiring 96 LEDs on a breadboard or perfboard, the single-sided KiCad layout arranges them into 24 parallel strings of 4 series LEDs with all traces on `B.Cu` and zero vias for fast, clean, cost-effective through-hole fabrication.
-2. **When & Where:** Bare board fabricated in **May 2025** at **T-Works in Raidurgam, Hyderabad** (right across from T-Hub) with the help of a mutual friend. Gerber and drill files exported from KiCad were submitted to their PCB prototyping lab (~**₹470**, approx. ₹470–₹500). The original May 2025 KiCad files and Gerbers were lost to Windows corruption. The files here were rebuilt later from the physical board with AI assistance.
+2. **When & Where:** Bare board fabricated in **May 2025** at **T-Works in Raidurgam, Hyderabad** (right across from T-Hub) with the help of a mutual friend. Gerber and drill files exported from KiCad were submitted to their PCB prototyping lab (~**₹470**, approx. ₹470–₹500). The original May 2025 KiCad files and Gerbers were lost to Windows corruption. The files here were rebuilt later from the physical board by **Venkata Manohar G**.
 3. **Fabrication & Assembly (T-Works Bare Board + Home Electronics Lab Soldering):**
    - CNC-drilled all through-holes for the 96 LEDs, resistors, header, and driver transistors at T-Works' PCB prototyping lab.
    - Imaged and chemically etched the `B.Cu` copper pattern on copper-clad FR-4 to remove unwanted copper.
