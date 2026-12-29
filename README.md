@@ -5,15 +5,7 @@
 **Single-sided (`B.Cu`) through-hole 96 white 5 mm LED array PCB (`12 × 8`, `3` banks × `4` series LEDs × `8` parallel strings) driven by an active-low NPN + MOSFET PWM stage (`BC547` + `CSZ44V`) with a `5 V` red power indicator (`D97`).**
 
 <p>
-  <a href="https://github.com/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG/stargazers"><img src="https://img.shields.io/github/stars/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG?style=flat&amp;color=gold" alt="GitHub Stars" /></a>
-  <a href="https://github.com/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG/network/members"><img src="https://img.shields.io/github/forks/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG?style=flat" alt="GitHub Forks" /></a>
-  <a href="https://github.com/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG/issues"><img src="https://img.shields.io/github/issues/Venkatamanohar369/96_LED_Array_PCB_Remastered_by_VMG" alt="Open Issues" /></a>
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/KiCad_10-Single_Sided_B.Cu-314CB0?logo=kicad&amp;logoColor=white" alt="KiCad 10 Single-Sided B.Cu" />
-  <img src="https://img.shields.io/badge/LED_Array-96_White_5mm_(4x8x3)-EAB308" alt="96 White 5mm LEDs" />
-  <img src="https://img.shields.io/badge/Supply-12V_Array_%2F_5V_Logic-DC2626" alt="12V Array / 5V Logic" />
   <img src="https://img.shields.io/badge/Original_V1-Tested_%26_Working-16A34A" alt="Original V1 Tested and Working" />
   <img src="https://img.shields.io/badge/Upgraded_V2-ERC%2FDRC_Clean_(Untested)-F59E0B" alt="Upgraded V2 ERC/DRC Clean" />
 </p>
